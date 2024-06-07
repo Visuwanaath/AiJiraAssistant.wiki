@@ -7,6 +7,9 @@ AWS + EC2 for the API
 # Model inference service:
 AWS Bedrock
 
+Smaller model for pre-parsing potential use:
+Amazon Sage Maker - more research needed
+
 # Potential Model architecture:
 The initial model for summarizing/parsing information
 
