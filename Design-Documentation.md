@@ -15,6 +15,7 @@ The primary model for inferring key points and conducting transactions to the AP
 # Primary Thirdparty API's:
 [Microsoft Graph API](https://learn.microsoft.com/en-us/graph/use-the-api)
 [Jira API](https://developer.atlassian.com/server/jira/platform/rest-apis/)
+[AWS Bedrock - npm](https://www.npmjs.com/package/@aws-sdk/client-bedrock)
 
 # Potential third party dependencies:
 [Graph Client - npm](https://www.npmjs.com/package/@microsoft/microsoft-graph-client)
