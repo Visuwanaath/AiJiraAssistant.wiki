@@ -42,3 +42,10 @@ Calculated assuming
 | Command R         | $0.0005  | $0.0015 |$8.78|
 | Claude 3 Haiku    | $0.00025 | $0.00125 |$5.06|
 | Claude Instant    | $0.0008  | $0.0024 |$14.04|
+
+
+# Future notes:
+
+AWS offers regex power output filtering and keyword filtering on a free tier.
+
+AWS also offers topic filtering at a paid tier. [AWS Bedrock Pricing ](https://aws.amazon.com/bedrock/pricing/)
