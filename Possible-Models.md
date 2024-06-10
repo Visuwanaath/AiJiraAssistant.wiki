@@ -1,4 +1,4 @@
-| Model | Price per input token| Price per output token |Price for 18,000 words (1 hour of transcript at 300 wpm)|
+| Model | Price per input token| Price per output token |Price for 1 hour of transcript|
 |-------------------|--------------------------------|--------------------------------|--------------------------------|
 | Amazon Titan Text Lite | $0.00015 | $0.0002 |$|
 | LLama 2 (13B)     | $0.0003  | $0.0006 |$|
