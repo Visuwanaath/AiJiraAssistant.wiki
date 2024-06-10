@@ -13,6 +13,7 @@ AWS Bedrock
 _Might experiment with sagemaker during testing phase._
 
 # Potential Model architecture:
+
 The initial model for summarizing/parsing information
 
 The primary model for inferring key points and conducting transactions to the API
