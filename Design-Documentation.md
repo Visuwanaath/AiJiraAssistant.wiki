@@ -30,6 +30,9 @@ The primary model for inferring key points and conducting transactions to the AP
 
 - [Jira Client - npm](https://www.npmjs.com/package/jira-client)
 # Potential Models
+Calculated assuming
+13,500 input tokens per hour of speaking and 
+1,350 output tokens per hour of speaking
 | Model | Price per 1000 input tokens| Price per 1000 output tokens |Price for 1 hour of transcript|
 |-------------------|--------------------------------|--------------------------------|--------------------------------|
 | Amazon Titan Text Lite | $0.00015 | $0.0002 |$2.30|
@@ -39,6 +42,3 @@ The primary model for inferring key points and conducting transactions to the AP
 | Command R         | $0.0005  | $0.0015 |$8.78|
 | Claude 3 Haiku    | $0.00025 | $0.00125 |$5.06|
 | Claude Instant    | $0.0008  | $0.0024 |$14.04|
-Calculated with
-13,500 input tokens per hour of speaking,
-13,500/10 output tokens per hour of speaking
