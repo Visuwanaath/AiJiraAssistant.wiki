@@ -8,7 +8,9 @@ AWS + EC2 for the API
 AWS Bedrock
 
 Smaller model for pre-parsing potential use:
-Amazon Sage Maker - more research needed
+AWS Bedrock
+
+_Might experiment with sagemaker during testing phase._
 
 # Potential Model architecture:
 The initial model for summarizing/parsing information
