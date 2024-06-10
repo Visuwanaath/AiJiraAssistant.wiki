@@ -39,3 +39,6 @@ The primary model for inferring key points and conducting transactions to the AP
 | Command R         | $0.0005  | $0.0015 |$8.78|
 | Claude 3 Haiku    | $0.00025 | $0.00125 |$5.06|
 | Claude Instant    | $0.0008  | $0.0024 |$14.04|
+Calculated with
+13,500 input tokens per hour of speaking,
+13,500/10 output tokens per hour of speaking
